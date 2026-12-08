@@ -1,0 +1,26 @@
+<section class="magflow-projects" aria-label="MagFlow research demonstrations">
+  {% if include.compact %}<h2>Research Highlights</h2>{% endif %}
+  <div class="magflow-project-grid">
+    <section id="magflow" aria-labelledby="magflow-title">
+      <h3 id="magflow-title">MagFlow: Density Control of Magnetic Millirobot Collectives <span class="research-paper-status">[Paper: Under review]</span></h3>
+      <div class="magflow-project-media">
+        <img src="{{ '/images/magflow-demo.gif' | relative_url }}" alt="Magnetic millirobots forming target shapes and separating into color groups" width="420" height="364" loading="lazy">
+      </div>
+      {% unless include.compact %}
+      <p>MagFlow controls collectives of passive magnetic millirobots through a shared electromagnetic field. Using camera-based density feedback, optimal transport guides the swarm toward target shapes, while a constrained control allocator converts the desired motion into feasible electromagnet commands. The system enables reset-free shape reconfiguration and separation of multiple groups. These capabilities are verified in both simulation and hardware experiments.</p>
+      {% endunless %}
+    </section>
+    <section id="magflow-agent-as-policy" aria-labelledby="magflow-agent-title">
+      <h3 id="magflow-agent-title">MagFlow: Agent as Policy <a href="{{ '/videos/magflow-agent-as-policy.mp4' | relative_url }}" aria-label="Open the MagFlow agent demonstration video">[Video]</a></h3>
+      <div class="magflow-project-media">
+        <video controls playsinline preload="none" aria-labelledby="magflow-agent-title" poster="{{ '/images/magflow-agent-as-policy.jpg' | relative_url }}" width="1280" height="862">
+          <source src="{{ '/videos/magflow-agent-as-policy.mp4' | relative_url }}" type="video/mp4">
+          <a href="{{ '/videos/magflow-agent-as-policy.mp4' | relative_url }}">Open the demonstration video.</a>
+        </video>
+      </div>
+      {% unless include.compact %}
+      <p>A language-model agent uses feedback on the swarm and the object to decide how the millirobots should push next. The recording shows the agent's decisions alongside an overhead view of the swarm pushing a T-shaped object toward the outlined target.</p>
+      {% endunless %}
+    </section>
+  </div>
+</section>

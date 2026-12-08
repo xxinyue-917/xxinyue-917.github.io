@@ -37,20 +37,7 @@ We adapt the swarmalator model to robots with omnidirectional, unicycle, and bic
   </div>
 </div>
 
-<div class="paper-box research-highlight" id="magflow">
-  <div class="paper-box-image">
-    <div>
-      <img src="{{ '/images/magflow-demo.gif' | relative_url }}" alt="MagFlow magnetic millirobot collectives reconfiguring between shapes and separating into eight color groups" width="420" height="364">
-    </div>
-  </div>
-  <div class="paper-box-text" markdown="1">
-
-<h3 id="magflow-title">MagFlow <span class="research-paper-status">[Paper: Under review]</span></h3>
-
-MagFlow controls collectives of passive magnetic millirobots through a shared electromagnetic field. Using camera-based density feedback, optimal transport guides the swarm toward target shapes, while a constrained control allocator converts the desired motion into feasible electromagnet commands. The system enables reset-free shape reconfiguration and separation of multiple groups. These capabilities are verified in both simulation and hardware experiments.
-
-  </div>
-</div>
+{% include magflow-projects.html %}
 
 # 📄 Publications
 
