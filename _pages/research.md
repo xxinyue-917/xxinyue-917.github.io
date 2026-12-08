@@ -65,7 +65,9 @@ MagFlow controls collectives of passive magnetic millirobots through a shared el
 
 <h3 id="magflow-agent-title">MagFlow: Agent as Policy <span class="research-paper-status">[Paper: Ongoing]</span></h3>
 
-A language-model agent uses feedback on the swarm and the object to choose the swarm's next target shape. This 24× recording shows the millirobots pushing a T-shaped object toward the outlined target.
+I extended MagFlow's shape controller to let a swarm of magnetic millirobots push an object to a specified position. Each electromagnet moves several robots at once, so I used the swarm's target shape as the action of a language-model policy. The agent chooses where the millirobots should gather for a push, and my controller uses optimal transport and quadratic programming to turn that choice into electromagnet commands. After observing how the swarm and object move, the agent can change the formation for the next push.
+
+I demonstrated this policy on our 32 × 32 electromagnet array, where the swarm pushed a round object and a T-shaped object to their target positions. The video shows the T-shaped object trial at 24× speed.
 
   </div>
 </div>
