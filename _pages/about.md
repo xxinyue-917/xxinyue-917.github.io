@@ -16,8 +16,6 @@ My research interests center on learning and control for intelligent robotic sys
 
 Outside of research, I’m an avid climber and outdoor enthusiast. My personal bests are V10 in bouldering and 5.13a in lead climbing. I also enjoy hiking, long-distance running, and snowboarding.
 
-{% include magflow-projects.html compact=true %}
-
 # 🔥 News
 
 - *2026.06*: One paper, “Nonreciprocal Swarmalators With Reconfigurable and Controllable Formations for Robot Collectives,” was accepted for publication in **Advanced Robotics Research**.

@@ -37,7 +37,38 @@ We adapt the swarmalator model to robots with omnidirectional, unicycle, and bic
   </div>
 </div>
 
-{% include magflow-projects.html %}
+<div class="paper-box research-highlight" id="magflow">
+  <div class="paper-box-image">
+    <div>
+      <img src="{{ '/images/magflow-demo.gif' | relative_url }}" alt="MagFlow magnetic millirobot collectives reconfiguring between shapes and separating into eight color groups" width="420" height="364">
+    </div>
+  </div>
+  <div class="paper-box-text" markdown="1">
+
+<h3 id="magflow-title">MagFlow: Density Control of Magnetic Millirobot Collectives <span class="research-paper-status">[Paper: Under review]</span></h3>
+
+MagFlow controls collectives of passive magnetic millirobots through a shared electromagnetic field. Using camera-based density feedback, optimal transport guides the swarm toward target shapes, while a constrained control allocator converts the desired motion into feasible electromagnet commands. The system enables reset-free shape reconfiguration and separation of multiple groups. These capabilities are verified in both simulation and hardware experiments.
+
+  </div>
+</div>
+
+<div class="paper-box research-highlight" id="magflow-agent-as-policy">
+  <div class="paper-box-image">
+    <div>
+      <video autoplay muted loop playsinline poster="{{ '/images/magflow-agent-as-policy.jpg' | relative_url }}" width="960" height="646" aria-labelledby="magflow-agent-title">
+        <source src="{{ '/videos/magflow-agent-as-policy-loop.mp4' | relative_url }}" type="video/mp4">
+        <a href="{{ '/videos/magflow-agent-as-policy-loop.mp4' | relative_url }}">View the accelerated MagFlow demonstration.</a>
+      </video>
+    </div>
+  </div>
+  <div class="paper-box-text" markdown="1">
+
+<h3 id="magflow-agent-title">MagFlow: Agent as Policy</h3>
+
+A language-model agent uses feedback on the swarm and the object to choose the swarm's next target shape. This 24× recording shows the millirobots pushing a T-shaped object toward the outlined target.
+
+  </div>
+</div>
 
 # 📄 Publications
 
